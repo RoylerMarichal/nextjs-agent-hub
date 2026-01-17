@@ -1,0 +1,58 @@
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- Logs y Dependencias (por si usas npm para herramientas de linting) ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+
+# --- Variables de Entorno (CRÍTICO) ---
+# Aunque sean ejemplos, evita subir tus keys reales de OpenAI/Anthropic/DB
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.pem
+
+# --- Archivos de Build de Next.js (Para la carpeta /examples) ---
+# Si pones ejemplos de código funcionales, ignora sus builds
+.next/
+out/
+build/
+dist/
+.vercel/
+
+# --- IDEs y Editores ---
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# --- Cursor / AI Tools ---
+# OJO: Queremos compartir .cursorrules, así que NO lo ignores.
+# Pero a veces Cursor crea carpetas de caché o indexación local.
+.cursor/
+.cursor-server/
+
+# --- Área de Pruebas (Playground) ---
+# Te recomiendo tener una carpeta donde probar tus prompts o
+# pegar respuestas de la IA sin que se suban al repo.
+scratch/
+temp/
+playground/
+private/
+drafts/
+
+# --- TypeScript ---
+*.tsbuildinfo
+next-env.d.ts 
+# ^ next-env.d.ts se regenera automáticamente, a veces es mejor ignorarlo
+# en repos de ejemplos para no ensuciar los diffs.
